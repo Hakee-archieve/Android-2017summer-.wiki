@@ -10,4 +10,3 @@
   
 ### 2. Backend wiki  
 -[Backend wiki](https://github.com/jshagold/Backend-2017summer-/wiki)
-  
