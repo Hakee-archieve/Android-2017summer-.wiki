@@ -58,7 +58,7 @@ ex) android:layout_weight="1.0"
 
 # [09/06]  
 ### linear layout 나머지 공부, relative layout시작  
-- layout 공통 -   
+< layout 공통 >   
 * 길이 조정  
 ex) android:layout_width="12dp"  
 * 높이 조정  
