@@ -62,10 +62,11 @@ ex) android:layout_weight="1.0"
 * 길이 조정  
 ex) android:layout_width="12dp"  
 * 높이 조정  
-ex) android:layout_height="33dp"  
-  
+ex) android:layout_height="33dp"    
 * 배경 색 조정  
-android:background="#00d15e"  
+ex) android:background="#00d15e"  
+* 텍스트 크기 조정  
+ex) android:textSize="30dp"  
   
 [wrap_content]  
 자신의 내용물만큼만 표시.  
