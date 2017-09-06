@@ -65,10 +65,10 @@ ex) android:layout_height="33dp"
 * 배경 색 조정  
 android:background="#00d15e"  
   
-
 [wrap_content]  
 자신의 내용물만큼만 표시.  
 ex) android:layout_width="wrap_content"  
+  
 [match_parent]  
 match_parent는 Layout 또는 View 위젯을 상위 Layout또는 parent view에 맞추어 크기조정  
 ex) android:layout_width="match_parent"  
@@ -79,12 +79,16 @@ ex) android:layout_width="match_parent"
 layout 안에서의 위치 선정  
 ex) android:layout_gravity="center"  
 ![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/layout_gravity%EA%B0%92.PNG?raw=true)  
+  
 [gravity]  
 view 안에서의 위치선정
 ex) android:gravity="bottom"
 ![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/gravity%EC%98%88%EC%8B%9C.PNG?raw=true)  
-
-
+  
+  
+  
+  
+  
 - linear layout -  
 [measureWithLargestChild]  
 가장 큰 넓이의 child view크기로 통일(수평배치일땐 길이조정, 수직배치일땐 높이조정)  
@@ -98,12 +102,12 @@ baselineAligned를 쓰는이유
 baselineAligned="false"로 하면 잘 맞춰진다.  
 출처: http://aroundck.tistory.com/2576  
   
-
-[baselineAlignedChildIndex]
-ex) android:baselineAlignedChildIndex="0"
-하위 메뉴의 위젯 중 몇번째 위젯에 정렬을 맞출 지 결정. 0은 첫번째, 1은 2번째..
-
-출처: http://pdongpdong.tistory.com/29 [피동피동]
+  
+[baselineAlignedChildIndex]  
+ex) android:baselineAlignedChildIndex="0"  
+하위 메뉴의 위젯 중 몇번째 위젯에 정렬을 맞출 지 결정. 0은 첫번째, 1은 2번째..  
+  
+출처: http://pdongpdong.tistory.com/29 [피동피동]  
 
 
 
