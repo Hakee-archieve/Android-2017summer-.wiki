@@ -27,19 +27,12 @@ button click listen
   
 ## [09/04]  
 ### linear layout공부
+- linear layout -  
 [orientation]  
 ![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/linearlayout%20vertical.PNG?raw=true)  
 linear layout을 가로(horizontal)로 표현할지 세로(vertical)로 표현할지 선택해준다.(default값은 horizontal이다)  
 ex) android:orientation="vertical"
   
-[wrap_content]  
-자신의 내용물 만큼만 표시해준다.  
-ex) android:layout_width="wrap_content"    
-  
-[match_parent]
-layout 또는 view위젯을 상위 layout이 허용하는 최대 크기에 맞게 늘릴때 사용되는 값이다.
-ex) android:layout_width="match_parent" 
-![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/layout%EA%B3%B5%ED%86%B5.PNG?raw=true)  
   
 [padding, margin]  
 padding은 view와 내용사이의 공간이고 margin은 layout과 view사이의 공간이다.(default값은 둘다 0이다)  
@@ -60,3 +53,57 @@ ex) android:layout_weight="1.0"
   
   
 출처: http://recipes4dev.tistory.com/89, https://developer.android.com
+
+## [09/06]  
+### linear layout 나머지 공부, relative layout시작  
+- layout 공통 -   
+* 길이 조정  
+ex) android:layout_width="12dp"  
+* 높이 조정  
+ex) android:layout_height="33dp"  
+  
+* 배경 색 조정  
+android:background="#00d15e"  
+  
+
+[wrap_content]  
+자신의 내용물만큼만 표시.  
+ex) android:layout_width="wrap_content"  
+[match_parent]  
+match_parent는 Layout 또는 View 위젯을 상위 Layout또는 parent view에 맞추어 크기조정  
+ex) android:layout_width="match_parent"  
+![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/layout%EA%B3%B5%ED%86%B5.PNG?raw=true)  
+  
+  
+[layout_gravity]
+layout 안에서의 위치 선정  
+ex) android:layout_gravity="center"  
+![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/layout_gravity%EA%B0%92.PNG?raw=true)  
+[gravity]  
+view 안에서의 위치선정
+ex) android:gravity="bottom"
+![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/gravity%EC%98%88%EC%8B%9C.PNG?raw=true)  
+
+
+- linear layout -  
+[measureWithLargestChild]  
+가장 큰 넓이의 child view크기로 통일(수평배치일땐 길이조정, 수직배치일땐 높이조정)  
+ex) android:measureWithLargestChild="true" true면 활성화 false면 비활성화  
+  
+[baselineAligend]  
+글자가 들어있는 뷰중에서 가장 크기가 큰 뷰를 기준으로 정렬(수평배치인 경우에만 적용된다. default는 true)  
+ex) android:baselineAligned="true" true면 활성화 false면 비활성화   
+baselineAligned를 쓰는이유  
+![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/baselineAligned%EC%98%88%EC%8B%9C.PNG?raw=true)  
+baselineAligned="false"로 하면 잘 맞춰진다.  
+출처: http://aroundck.tistory.com/2576  
+  
+
+[baselineAlignedChildIndex]
+ex) android:baselineAlignedChildIndex="0"
+하위 메뉴의 위젯 중 몇번째 위젯에 정렬을 맞출 지 결정. 0은 첫번째, 1은 2번째..
+
+출처: http://pdongpdong.tistory.com/29 [피동피동]
+
+
+
