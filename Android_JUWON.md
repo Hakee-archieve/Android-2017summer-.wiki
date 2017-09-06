@@ -5,7 +5,7 @@
 2. 안드로이드: Android Studio를 활용한 안드로이드 프로그래밍, 한빛아카데미 (ISBN: 979-11-5664-248-0)
 
 ## 2017-09-03
-### XML 문법 기초
+### XML: Chapter 02 - XML 문법 기초
 
 ![20170903-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-01.PNG)
 
@@ -44,7 +44,7 @@ XML 주석은 아래와 같은 형식을 따른다. XML 주석은 XML 선언보�
 ```
 
 ## 2017-09-06
-### XML 네임스페이스
+### XML: Chapter 02 - XML 네임스페이스
 XML 네임스페이스(namespace)란 한 문서 내에 중복해서 정의하고 있는 요소나 이름이 충돌하는 것을 해결하고, 각각의 요소명이나 속성명을 정확하게 인식하게 하는 방법이다.
 
 선언은 주로 접두사를 사용하여 선언하며, 이 경우 특정 요소에 대해 xmlns: (XML Name Space) 속성을 사용한다. 형식은 아래와 같다. 이 때, xmlns: 속성의 값은 어떠한 URI형식의 문자열이어야 한다. 주로 해당 요소나 속성에 대한 내용(혹은 XML 스키마)이 들어 있는 URL을 사용하지만 굳이 접속이 가능한 경로를 적지 않아도 된다. 즉, 가상의 URI로 작성할 수도 있다. (ex: http://www.aabbcd.org/xml)
@@ -56,3 +56,22 @@ XML 네임스페이스(namespace)란 한 문서 내에 중복해서 정의하고
 ![20170906-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170906-01.PNG)
 
 [XML 네임스페이스를 사용한 예시. 여기에선 "st"와 "pf"라는 이름의 네임스페이스를 선언하여 사용했다.]
+
+
+### 안드로이드: Chapter 01 - 안드로이드 개발 환경 구축
+JDK 8 & Android Studio
+
+### 안드로이드: Chapter 02 - 안드로이드 애플리케이션 만들어보기
+
+Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
+
+안드로이드앱 개발의 간단한 과정은 이렇다.
+
+1. 안드로이드 프로젝트 생성
+2. 화면 디자인 및 편집 (*.xml)
+3. Java 코드 작성 및 수정 (*.java)
+4. 프로젝트 실행 및 결과 확인 (실제 디바이스 or AVD)
+5. 정상 작동되면 넘어가고, 아니면 2나 3과정으로 돌아가기 (무한반복...)
+6. 안드로이드 애플리케이션 개발 완료
+
+그리고 프로그래밍 도중, ActionBarActivity가 deprecation되어 AppCompactActivity로 수정하길 권유된 것에 대해서 궁금했는데, 안드로이드 스튜디오에서 제공하는 Support Library는 22.1.0 버전까지는 ActionBarActivity를 모든 액티비티의 Base 클래스로 정해줬지만 그 이후 버전부터는 모든 액티비티가 AppCompactActivity를 Base 클래스로 사용하기 때문이라고 한다.
