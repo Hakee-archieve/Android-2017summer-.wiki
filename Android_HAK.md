@@ -27,7 +27,7 @@ button click listen
   
   
   
-## [09/04]  
+# [09/04]  
 ### linear layout공부
 - linear layout -  
 [orientation]  
@@ -56,7 +56,7 @@ ex) android:layout_weight="1.0"
   
 출처: http://recipes4dev.tistory.com/89, https://developer.android.com
 
-## [09/06]  
+# [09/06]  
 ### linear layout 나머지 공부, relative layout시작  
 - layout 공통 -   
 * 길이 조정  
