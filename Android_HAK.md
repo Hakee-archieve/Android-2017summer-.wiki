@@ -29,7 +29,7 @@ button click listen
   
 # [09/04]  
 ### linear layout공부
-- linear layout -  
+< linear layout >  
 [orientation]  
 ![](https://github.com/jshagold/Android-2017summer-/blob/feature/hak/image_hak/linearlayout%20vertical.PNG?raw=true)  
 linear layout을 가로(horizontal)로 표현할지 세로(vertical)로 표현할지 선택해준다.(default값은 horizontal이다)  
