@@ -12,7 +12,7 @@
 [XML 파일 예시]
 
 
-XML의 구조는 선언부, 주석으로 되어 있다.
+XML의 구조는 선언부, 데이터(+ 요소, 속성), 주석으로 되어 있다.
 
 1. XML 선언부
 XML 선언부는 아래와 같은 서식을 따른다. 선언부 선언 시 version 속성은 필수이며 encoding, standalone은 선택 표현이고 "<?xml"로 시작해야 하며 공백이 있어서는 안된다.
@@ -34,3 +34,25 @@ XML 요소는 XML 문서 내에 데이터를 표현하기 위한 태그 정의�
 ![20170903-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-02.PNG)
 
 [안드로이드의 레이아웃 xml 예시 (구조만 보자.)]
+
+
+3. XML 주석(Comment)
+XML 주석은 아래와 같은 형식을 따른다. XML 주석은 XML 선언보다 먼저 사용할 수 없으며 다른 요소의 내부에 사용할 수 없다. 또한 주석 내부에 '--' 무나를 사용할 수 없다.
+
+```{.xml}
+<!--Comment-->
+```
+
+## 2017-09-06
+### XML 네임스페이스
+XML 네임스페이스(namespace)란 한 문서 내에 중복해서 정의하고 있는 요소나 이름이 충돌하는 것을 해결하고, 각각의 요소명이나 속성명을 정확하게 인식하게 하는 방법이다.
+
+선언은 주로 접두사를 사용하여 선언하며, 이 경우 특정 요소에 대해 xmlns: (XML Name Space) 속성을 사용한다. 형식은 아래와 같다. 이 때, xmlns: 속성의 값은 어떠한 URI형식의 문자열이어야 한다. 주로 해당 요소나 속성에 대한 내용이 들어 있는 URL을 사용하지만 굳이 접속이 가능한 경로를 적지 않아도 된다. 즉, 더미 URI로 작성할 수 있다. (ex: http://www.aabbcd.org/xml)
+
+```{.xml}
+<prefix_name:element_name xmlns:prefix_name = "URI_Reference">
+```
+
+![20170906-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170906-01.PNG)
+
+[XML 네임스페이스를 사용한 예시. 여기에선 "st"와 "pf"라는 이름의 네임스페이스를 선언하여 사용했다.]
