@@ -2,6 +2,8 @@
 # [progress]  
 
 # [앱의 구조가 보여서 개발 방향이 보이는 정도의 공부가 목표.]  
+
+## 공부 진행 순서  
 [xml]  
 1. linear layout  
 2. relative layout  
