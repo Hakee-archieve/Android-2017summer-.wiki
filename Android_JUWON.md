@@ -76,7 +76,7 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 
 그리고 프로그래밍 도중, ActionBarActivity가 deprecation되어 AppCompactActivity로 수정하길 권유된 것에 대해서 궁금했는데, 안드로이드 스튜디오에서 제공하는 Support Library는 22.1.0 버전까지는 ActionBarActivity를 모든 액티비티의 Base 클래스로 정해줬지만 그 이후 버전부터는 모든 액티비티가 AppCompactActivity를 Base 클래스로 사용하기 때문이라고 한다.
 
-## 2017-09-06
+## 2017-09-10
 
 ### 안드로이드: Chapter 02 - 안드로이드 애플리케이션 만들어보기
 
