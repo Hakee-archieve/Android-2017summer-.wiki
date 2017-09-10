@@ -75,3 +75,63 @@ Chapter 02에 적혀 있는 내용대로 앱을 간단히 생성해보았다.
 6. 안드로이드 애플리케이션 개발 완료
 
 그리고 프로그래밍 도중, ActionBarActivity가 deprecation되어 AppCompactActivity로 수정하길 권유된 것에 대해서 궁금했는데, 안드로이드 스튜디오에서 제공하는 Support Library는 22.1.0 버전까지는 ActionBarActivity를 모든 액티비티의 Base 클래스로 정해줬지만 그 이후 버전부터는 모든 액티비티가 AppCompactActivity를 Base 클래스로 사용하기 때문이라고 한다.
+
+## 2017-09-06
+
+### 안드로이드: Chapter 02 - 안드로이드 애플리케이션 만들어보기
+
+이 챕터의 BaseApp 예제를 작성해보았다. 오늘 위키에서는 BaseApp을 작성하면서 구석구석 모르는 점에 대해서 두서없이 설명한다.
+
+이 책의 예제는 주로 LinearLayout을 사용해서 처음 앱을 생성할 때 나오는 레이아웃인 android.support.constraint.ConstraintLayout (줄여서 ConstraintLayout) 대신에 LinearLayout을 사용하겠다.
+
+![20170910-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-01.PNG)
+
+[BaseApp 프로젝트의 activity_main.xml 일부. Button 컴포넌트에 대한 사진이다.]
+
+컴포넌트의 ID를 지정하는 방법은 android:id="@+id/지정ID"이다. @은 리소스에서 참조하라는 의미이며 @+는 리소스에 추가하라는 의미이다. 그러므로 android:id="@+id/지정ID" 를 해석해보면 android 네임스페이스의 id 속성은 id라는 리소스에서 참조하되 뒤에 적힌 지정ID를 id 리소스에 추가하라는 뜻이 된다.
+
+다른 문구로 android:text="@string/strBtn1" 도 있는데 이를 해석해보면 android 네임스페이스의 text 속성은 string이라는 리소스의 strBtn1 요소를 참조한다는 뜻이다. 이 경우 +가 없으니 존재하는 요소를 참조해야 하는데 만일 string 리소스에 strBtn1 요소가 없다면 오류가 발생한다. 다음과 같이 string 리소스(res/values/strings.xml)에 다음과 같은 데이터가 있어야 오류가 나지 않는다.
+
+![20170910-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-02.PNG)
+
+[BaseApp 프로젝트의 strings.xml]
+
+
+
+컴포넌트를 사용하기 위해서는 Java 코드에서 수정을 해야 하는데 Java 코드에서 접근하기 위해서 컴포넌트에 대한 멤버변수를 하나 만든다. 그 다음 그 변수에 findViewById() 메서드를 사용하여 xml 파일과 변수를 연결시킨다. 단순히 findViewById()만 쓰면 자료형이 다르기 때문에 해당 컴포넌트 자료형으로 형변환을 해 주어야 한다.
+
+![20170910-03](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-03.PNG)
+
+[BaseApp 프로젝트의 MainActivity.java]
+
+다음은 그 컴포넌트에 클리할 시 발동할 이벤트에 대해 정의하는 코드이다. 형식은 이렇다.
+
+```{.java}
+컴포넌트.set이벤트리스너(new View.이벤트리스너() {@Override public void 오버라이드 메서드(View 뷰) { 동작할 코드 }});
+```
+
+사진을 보면서 설명하겠다. 버튼을 클릭했을 때 작동하는 클래스를 익명 내부 클래스로 정의했다. onClick() 메서드는 버튼을 클릭했을 때 실제로 작동하는 오버라이드된 메서드로, 이 내부에 버튼을 클릭할 때 작동하는 코드를 작성하면 된다.
+
+![20170910-04](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-04.PNG)
+
+[MainActivity.java의 Toast]
+
+이 때, 작동하는 코드는 Toast.makeText() 인데 이는 화면에서 잠깐 나타나는 메시지를 나오게 해주는 메서드이다. 이 코드가 작동되면 이러한 화면이 나온다.
+
+![20170910-05](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-05.png)
+
+[실제 안드로이드 앱 상에서 나타나는 토스트 메시지]
+
+Toast.makeText() 의 형식은 이렇다.
+
+```{.java}
+Toast.makeText(getApplicationContext(), 출력할 메시지 내용, 짧게(Toast.LENGTH_SHORT) or 길게(Toast.LENGTH_LONG) 나타내기).show();
+```
+
+getApplicationContext() 메서드는 현재 애플리케이션의 컨텍스트를 가져오는 메서드이다.
+
+![20170910-06](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170910-06.PNG)
+
+[BaseApp 프로젝트의 R.java]
+
+그리고 findViewById(R.id.button1) 에서 "R"이 무엇을 뜻하는지 간단히 설명하겠다. "R"은 하나의 클래스이며 레이아웃 파일(예: activity_main.xml), strings.xml에 들어있는 문자열, 버튼 등의 id, 이미지 파일의 id 등은 모드두 "R 클래스"에 자동으로 등록된다. 전에 strings.xml에 한 문자열도 R.string.strBtn1으로 접근할 수 있다. R.java에 등록된 것은 모두 자동으로 등록되며, 각각 고유의 16진수 상수를 정의해주는데 "절대" 직접 수정하면 안 된다.
