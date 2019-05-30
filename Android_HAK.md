@@ -1,7 +1,7 @@
 # [Android_findpeople](https://github.com/Jaram2017/Android_findpeople)로 repository이동.  
   
   
-  
+ div의 클래스는 div다
   
 스터디 진행 -정성학  
 # [progress]  
